@@ -289,6 +289,11 @@ namespace System.Net.NetworkInformation {
 			return ipv4stats;
 		}
 
+		public override IPInterfaceStatistics GetIPStatistics ()
+		{
+			return GetIPv4Statistics ();
+		}
+
 		public override OperationalStatus OperationalStatus {
 			get {
 #if MONODROID
