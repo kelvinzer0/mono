@@ -158,6 +158,11 @@ namespace System.Net.NetworkInformation {
 			return ip4stats;
 		}
 
+		public override IPInterfaceStatistics GetIPStatistics ()
+		{
+			return GetIPv4Statistics ();
+		}
+
 		public override PhysicalAddress GetPhysicalAddress ()
 		{
 			byte [] bytes = new byte [addr.PhysicalAddressLength];
